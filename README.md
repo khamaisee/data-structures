@@ -1,7 +1,5 @@
 # Data Structures
 
-Projects from my Data Structures course. Each project is in its own folder and has its own README.
-
 | Project | Language | Description |
 |---------|----------|-------------|
 | [AVL Tree](avl-tree/) | Python | Self-balancing binary search tree with finger search, join and split |
